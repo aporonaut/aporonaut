@@ -169,11 +169,11 @@ MARQUEE:CONFIG -->
 <!-- CHESS_PUZZLE:START -->
 <div align="center">
     <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://www.chess.com/dynboard?fen=6k1/ppb2p1p/1qp4Q/3p2p1/P7/1PN3nP/1BP3PK/4R3%20b%20-%20-%200%2027&board=walnut&piece=neo&size=3&flip=true" />
-        <img src="https://www.chess.com/dynboard?fen=6k1/ppb2p1p/1qp4Q/3p2p1/P7/1PN3nP/1BP3PK/4R3%20b%20-%20-%200%2027&board=brown&piece=neo&size=3&flip=true" alt="Undercover Smother" width="55%" />
+        <source media="(prefers-color-scheme: dark)" srcset="https://www.chess.com/dynboard?fen=6R1/1B6/4k2p/1q6/1P5p/1K6/8/8%20w%20-%20-%200%201&board=walnut&piece=neo&size=3" />
+        <img src="https://www.chess.com/dynboard?fen=6R1/1B6/4k2p/1q6/1P5p/1K6/8/8%20w%20-%20-%200%201&board=brown&piece=neo&size=3" alt="Unshakable Tail" width="55%" />
     </picture>
     <br />
-    <a href="https://www.chess.com/daily/2026-11-28"><b>&#9823; Solve today's puzzle on Chess.com</b></a>
+    <a href="https://www.chess.com/daily/2026-11-29"><b>&#9823; Solve today's puzzle on Chess.com</b></a>
 </div>
 <!-- CHESS_PUZZLE:END -->
 
