@@ -169,11 +169,11 @@ MARQUEE:CONFIG -->
 <!-- CHESS_PUZZLE:START -->
 <div align="center">
     <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://www.chess.com/dynboard?fen=8/8/2kp4/p4n2/2K1p3/1P2P3/1B3rr1/R1Q4R%20b%20-%20-%200%201&board=walnut&piece=neo&size=3&flip=true" />
-        <img src="https://www.chess.com/dynboard?fen=8/8/2kp4/p4n2/2K1p3/1P2P3/1B3rr1/R1Q4R%20b%20-%20-%200%201&board=brown&piece=neo&size=3&flip=true" alt="Nowhere to Hide" width="55%" />
+        <source media="(prefers-color-scheme: dark)" srcset="https://www.chess.com/dynboard?fen=5k2/4r1pp/1bp2q2/1nNpR3/p1rP2P1/P1P2P2/PB3Q1P/5RK1%20b%20-%20-%200%2024&board=walnut&piece=neo&size=3&flip=true" />
+        <img src="https://www.chess.com/dynboard?fen=5k2/4r1pp/1bp2q2/1nNpR3/p1rP2P1/P1P2P2/PB3Q1P/5RK1%20b%20-%20-%200%2024&board=brown&piece=neo&size=3&flip=true" alt="Lurking in the Shadows" width="55%" />
     </picture>
     <br />
-    <a href="https://www.chess.com/daily/2026-12-01"><b>&#9823; Solve today's puzzle on Chess.com</b></a>
+    <a href="https://www.chess.com/daily/2026-12-02"><b>&#9823; Solve today's puzzle on Chess.com</b></a>
 </div>
 <!-- CHESS_PUZZLE:END -->
 
