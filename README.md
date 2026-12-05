@@ -169,11 +169,11 @@ MARQUEE:CONFIG -->
 <!-- CHESS_PUZZLE:START -->
 <div align="center">
     <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://www.chess.com/dynboard?fen=k7/p7/NpP5/1P4rp/3N2p1/6P1/5PK1/r7%20w%20-%20-%200%201&board=walnut&piece=neo&size=3" />
-        <img src="https://www.chess.com/dynboard?fen=k7/p7/NpP5/1P4rp/3N2p1/6P1/5PK1/r7%20w%20-%20-%200%201&board=brown&piece=neo&size=3" alt="Cook the Rooks 🔥" width="55%" />
+        <source media="(prefers-color-scheme: dark)" srcset="https://www.chess.com/dynboard?fen=6k1/p4ppp/1pr3b1/4P3/P2P4/BNb4P/5PP1/1R4K1%20w%20-%20-%202%2037&board=walnut&piece=neo&size=3" />
+        <img src="https://www.chess.com/dynboard?fen=6k1/p4ppp/1pr3b1/4P3/P2P4/BNb4P/5PP1/1R4K1%20w%20-%20-%202%2037&board=brown&piece=neo&size=3" alt="Pin and Spin" width="55%" />
     </picture>
     <br />
-    <a href="https://www.chess.com/daily/2026-12-04"><b>&#9823; Solve today's puzzle on Chess.com</b></a>
+    <a href="https://www.chess.com/daily/2026-12-05"><b>&#9823; Solve today's puzzle on Chess.com</b></a>
 </div>
 <!-- CHESS_PUZZLE:END -->
 
