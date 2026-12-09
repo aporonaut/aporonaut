@@ -169,11 +169,11 @@ MARQUEE:CONFIG -->
 <!-- CHESS_PUZZLE:START -->
 <div align="center">
     <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://www.chess.com/dynboard?fen=r2qr3/1b3ppk/p1p2b1p/Pn2p3/2B1P2P/2N2PQ1/2PB2RP/4R1K1%20b%20-%20-%200%2015&board=walnut&piece=neo&size=3&flip=true" />
-        <img src="https://www.chess.com/dynboard?fen=r2qr3/1b3ppk/p1p2b1p/Pn2p3/2B1P2P/2N2PQ1/2PB2RP/4R1K1%20b%20-%20-%200%2015&board=brown&piece=neo&size=3&flip=true" alt="No Strings Attached" width="55%" />
+        <source media="(prefers-color-scheme: dark)" srcset="https://www.chess.com/dynboard?fen=4q2b/7k/2r1p1np/p2pP3/1p1P2Qp/1P1BPR1P/6PK/8%20w%20-%20-%200%2027&board=walnut&piece=neo&size=3" />
+        <img src="https://www.chess.com/dynboard?fen=4q2b/7k/2r1p1np/p2pP3/1p1P2Qp/1P1BPR1P/6PK/8%20w%20-%20-%200%2027&board=brown&piece=neo&size=3" alt="Hikaru's Regal Heist 🥳" width="55%" />
     </picture>
     <br />
-    <a href="https://www.chess.com/daily/2026-12-08"><b>&#9823; Solve today's puzzle on Chess.com</b></a>
+    <a href="https://www.chess.com/daily/2026-12-09"><b>&#9823; Solve today's puzzle on Chess.com</b></a>
 </div>
 <!-- CHESS_PUZZLE:END -->
 
