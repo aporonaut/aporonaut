@@ -169,11 +169,11 @@ MARQUEE:CONFIG -->
 <!-- CHESS_PUZZLE:START -->
 <div align="center">
     <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://www.chess.com/dynboard?fen=3k4/5pb1/2P5/pN5P/1p6/1P3p2/1P6/3K4%20w%20-%20-%200%201&board=walnut&piece=neo&size=3" />
-        <img src="https://www.chess.com/dynboard?fen=3k4/5pb1/2P5/pN5P/1p6/1P3p2/1P6/3K4%20w%20-%20-%200%201&board=brown&piece=neo&size=3" alt="Royal Ankle Breaker" width="55%" />
+        <source media="(prefers-color-scheme: dark)" srcset="https://www.chess.com/dynboard?fen=5r2/p4b2/nbp4p/5Bpk/1R6/B3P1P1/P4K2/8%20w%20-%20-%200%201&board=walnut&piece=neo&size=3" />
+        <img src="https://www.chess.com/dynboard?fen=5r2/p4b2/nbp4p/5Bpk/1R6/B3P1P1/P4K2/8%20w%20-%20-%200%201&board=brown&piece=neo&size=3" alt="Smoke Out" width="55%" />
     </picture>
     <br />
-    <a href="https://www.chess.com/daily/2026-12-11"><b>&#9823; Solve today's puzzle on Chess.com</b></a>
+    <a href="https://www.chess.com/daily/2026-12-12"><b>&#9823; Solve today's puzzle on Chess.com</b></a>
 </div>
 <!-- CHESS_PUZZLE:END -->
 
