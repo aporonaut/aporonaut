@@ -169,11 +169,11 @@ MARQUEE:CONFIG -->
 <!-- CHESS_PUZZLE:START -->
 <div align="center">
     <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://www.chess.com/dynboard?fen=1Qb1k2r/r3n1pp/1p2N1q1/2b5/1n6/1BN5/1PPB2PP/2KR1R2%20b%20k%20-%200%2023&board=walnut&piece=neo&size=3&flip=true" />
-        <img src="https://www.chess.com/dynboard?fen=1Qb1k2r/r3n1pp/1p2N1q1/2b5/1n6/1BN5/1PPB2PP/2KR1R2%20b%20k%20-%200%2023&board=brown&piece=neo&size=3&flip=true" alt="Gift Wrapped Mate in 3 🎁" width="55%" />
+        <source media="(prefers-color-scheme: dark)" srcset="https://www.chess.com/dynboard?fen=1r1r1n2/p3pQbk/8/2p1N3/2P1pP2/3p2P1/q3n1PK/3B3R%20w%20-%20-%200%201&board=walnut&piece=neo&size=3" />
+        <img src="https://www.chess.com/dynboard?fen=1r1r1n2/p3pQbk/8/2p1N3/2P1pP2/3p2P1/q3n1PK/3B3R%20w%20-%20-%200%201&board=brown&piece=neo&size=3" alt="Mate in 4 is Coming to Town!" width="55%" />
     </picture>
     <br />
-    <a href="https://www.chess.com/daily/2026-12-16"><b>&#9823; Solve today's puzzle on Chess.com</b></a>
+    <a href="https://www.chess.com/daily/2026-12-17"><b>&#9823; Solve today's puzzle on Chess.com</b></a>
 </div>
 <!-- CHESS_PUZZLE:END -->
 
