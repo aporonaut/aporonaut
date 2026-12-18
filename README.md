@@ -169,11 +169,11 @@ MARQUEE:CONFIG -->
 <!-- CHESS_PUZZLE:START -->
 <div align="center">
     <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://www.chess.com/dynboard?fen=1r1r1n2/p3pQbk/8/2p1N3/2P1pP2/3p2P1/q3n1PK/3B3R%20w%20-%20-%200%201&board=walnut&piece=neo&size=3" />
-        <img src="https://www.chess.com/dynboard?fen=1r1r1n2/p3pQbk/8/2p1N3/2P1pP2/3p2P1/q3n1PK/3B3R%20w%20-%20-%200%201&board=brown&piece=neo&size=3" alt="Mate in 4 is Coming to Town!" width="55%" />
+        <source media="(prefers-color-scheme: dark)" srcset="https://www.chess.com/dynboard?fen=r6k/1bp1rpp1/1n5p/1p6/5PP1/qPB1p3/P6R/KB2Q3%20w%20-%20-%200%201&board=walnut&piece=neo&size=3" />
+        <img src="https://www.chess.com/dynboard?fen=r6k/1bp1rpp1/1n5p/1p6/5PP1/qPB1p3/P6R/KB2Q3%20w%20-%20-%200%201&board=brown&piece=neo&size=3" alt="Clear Room for Mate in 5" width="55%" />
     </picture>
     <br />
-    <a href="https://www.chess.com/daily/2026-12-17"><b>&#9823; Solve today's puzzle on Chess.com</b></a>
+    <a href="https://www.chess.com/daily/2026-12-18"><b>&#9823; Solve today's puzzle on Chess.com</b></a>
 </div>
 <!-- CHESS_PUZZLE:END -->
 
