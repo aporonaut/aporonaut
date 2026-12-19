@@ -169,11 +169,11 @@ MARQUEE:CONFIG -->
 <!-- CHESS_PUZZLE:START -->
 <div align="center">
     <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://www.chess.com/dynboard?fen=r6k/1bp1rpp1/1n5p/1p6/5PP1/qPB1p3/P6R/KB2Q3%20w%20-%20-%200%201&board=walnut&piece=neo&size=3" />
-        <img src="https://www.chess.com/dynboard?fen=r6k/1bp1rpp1/1n5p/1p6/5PP1/qPB1p3/P6R/KB2Q3%20w%20-%20-%200%201&board=brown&piece=neo&size=3" alt="Clear Room for Mate in 5" width="55%" />
+        <source media="(prefers-color-scheme: dark)" srcset="https://www.chess.com/dynboard?fen=r4k2/5P2/B2P4/4bP2/7p/1rp1pP2/8/4K1R1%20w%20-%20-%200%201&board=walnut&piece=neo&size=3" />
+        <img src="https://www.chess.com/dynboard?fen=r4k2/5P2/B2P4/4bP2/7p/1rp1pP2/8/4K1R1%20w%20-%20-%200%201&board=brown&piece=neo&size=3" alt="Mate in 6 Down the Chimney" width="55%" />
     </picture>
     <br />
-    <a href="https://www.chess.com/daily/2026-12-18"><b>&#9823; Solve today's puzzle on Chess.com</b></a>
+    <a href="https://www.chess.com/daily/2026-12-19"><b>&#9823; Solve today's puzzle on Chess.com</b></a>
 </div>
 <!-- CHESS_PUZZLE:END -->
 
