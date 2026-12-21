@@ -169,11 +169,11 @@ MARQUEE:CONFIG -->
 <!-- CHESS_PUZZLE:START -->
 <div align="center">
     <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://www.chess.com/dynboard?fen=1r3k2/p4ppp/b7/Qp3N2/3pP1P1/1P6/P2rqPK1/R6R%20w%20-%20-%200%201&board=walnut&piece=neo&size=3" />
-        <img src="https://www.chess.com/dynboard?fen=1r3k2/p4ppp/b7/Qp3N2/3pP1P1/1P6/P2rqPK1/R6R%20w%20-%20-%200%201&board=brown&piece=neo&size=3" alt="Smothered & Anastasia Mate in 7" width="55%" />
+        <source media="(prefers-color-scheme: dark)" srcset="https://www.chess.com/dynboard?fen=5K1k/6pp/5p2/3p3P/p2P4/2P2P1p/pB6/b7%20w%20-%20-%200%201&board=walnut&piece=neo&size=3" />
+        <img src="https://www.chess.com/dynboard?fen=5K1k/6pp/5p2/3p3P/p2P4/2P2P1p/pB6/b7%20w%20-%20-%200%201&board=brown&piece=neo&size=3" alt="Push, Zigzag to Mate in 8" width="55%" />
     </picture>
     <br />
-    <a href="https://www.chess.com/daily/2026-12-20"><b>&#9823; Solve today's puzzle on Chess.com</b></a>
+    <a href="https://www.chess.com/daily/2026-12-21"><b>&#9823; Solve today's puzzle on Chess.com</b></a>
 </div>
 <!-- CHESS_PUZZLE:END -->
 
