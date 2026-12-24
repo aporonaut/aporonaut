@@ -169,11 +169,11 @@ MARQUEE:CONFIG -->
 <!-- CHESS_PUZZLE:START -->
 <div align="center">
     <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://www.chess.com/dynboard?fen=1k1r4/pppb2b1/7r/2RPpp1q/QRN3pP/1P2P3/5K2/8%20w%20-%20-%200%201&board=walnut&piece=neo&size=3" />
-        <img src="https://www.chess.com/dynboard?fen=1k1r4/pppb2b1/7r/2RPpp1q/QRN3pP/1P2P3/5K2/8%20w%20-%20-%200%201&board=brown&piece=neo&size=3" alt="Mate in 9 Chase to the Center" width="55%" />
+        <source media="(prefers-color-scheme: dark)" srcset="https://www.chess.com/dynboard?fen=rr4k1/2pbp1p1/4N1Rp/4BPP1/7q/p2P1p1n/2P2P2/1R5K%20w%20-%20-%200%201&board=walnut&piece=neo&size=3" />
+        <img src="https://www.chess.com/dynboard?fen=rr4k1/2pbp1p1/4N1Rp/4BPP1/7q/p2P1p1n/2P2P2/1R5K%20w%20-%20-%200%201&board=brown&piece=neo&size=3" alt="Mate in 11 Windmill & Chill" width="55%" />
     </picture>
     <br />
-    <a href="https://www.chess.com/daily/2026-12-22"><b>&#9823; Solve today's puzzle on Chess.com</b></a>
+    <a href="https://www.chess.com/daily/2026-12-24"><b>&#9823; Solve today's puzzle on Chess.com</b></a>
 </div>
 <!-- CHESS_PUZZLE:END -->
 
