@@ -169,11 +169,11 @@ MARQUEE:CONFIG -->
 <!-- CHESS_PUZZLE:START -->
 <div align="center">
     <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://www.chess.com/dynboard?fen=r2qk1nr/pp3pbp/3p2p1/3P4/2PpPPb1/5NP1/PP2B2P/RN1QK2R%20b%20KQkq%20-%201%201&board=walnut&piece=neo&size=3&flip=true" />
-        <img src="https://www.chess.com/dynboard?fen=r2qk1nr/pp3pbp/3p2p1/3P4/2PpPPb1/5NP1/PP2B2P/RN1QK2R%20b%20KQkq%20-%201%201&board=brown&piece=neo&size=3&flip=true" alt="Slow Your Roll" width="55%" />
+        <source media="(prefers-color-scheme: dark)" srcset="https://www.chess.com/dynboard?fen=r4r1k/1q1pNppp/bp1Q4/p1p1PN2/P1B1n3/1P1R4/5PPP/6K1%20w%20-%20-%200%201&board=walnut&piece=neo&size=3" />
+        <img src="https://www.chess.com/dynboard?fen=r4r1k/1q1pNppp/bp1Q4/p1p1PN2/P1B1n3/1P1R4/5PPP/6K1%20w%20-%20-%200%201&board=brown&piece=neo&size=3" alt="I Literally Don’t Care 😏" width="55%" />
     </picture>
     <br />
-    <a href="https://www.chess.com/daily/2026-12-26"><b>&#9823; Solve today's puzzle on Chess.com</b></a>
+    <a href="https://www.chess.com/daily/2026-12-27"><b>&#9823; Solve today's puzzle on Chess.com</b></a>
 </div>
 <!-- CHESS_PUZZLE:END -->
 
