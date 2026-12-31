@@ -169,11 +169,11 @@ MARQUEE:CONFIG -->
 <!-- CHESS_PUZZLE:START -->
 <div align="center">
     <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://www.chess.com/dynboard?fen=R2r2nr/Q5pp/1pk1Pp2/3p4/3P4/1q2P3/5PPP/1b2KB1R%20w%20K%20-%200%2020&board=walnut&piece=neo&size=3" />
-        <img src="https://www.chess.com/dynboard?fen=R2r2nr/Q5pp/1pk1Pp2/3p4/3P4/1q2P3/5PPP/1b2KB1R%20w%20K%20-%200%2020&board=brown&piece=neo&size=3" alt="Aman, a Plan, gg! 🎉" width="55%" />
+        <source media="(prefers-color-scheme: dark)" srcset="https://www.chess.com/dynboard?fen=2r3k1/5ppp/3p4/p2P3P/Qb2q3/4R3/P1r2PP1/R3NK2%20b%20-%20-%200%2030&board=walnut&piece=neo&size=3&flip=true" />
+        <img src="https://www.chess.com/dynboard?fen=2r3k1/5ppp/3p4/p2P3P/Qb2q3/4R3/P1r2PP1/R3NK2%20b%20-%20-%200%2030&board=brown&piece=neo&size=3&flip=true" alt="When the Ball Drops 🥳" width="55%" />
     </picture>
     <br />
-    <a href="https://www.chess.com/daily/2026-12-30"><b>&#9823; Solve today's puzzle on Chess.com</b></a>
+    <a href="https://www.chess.com/daily/2026-12-31"><b>&#9823; Solve today's puzzle on Chess.com</b></a>
 </div>
 <!-- CHESS_PUZZLE:END -->
 
