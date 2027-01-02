@@ -169,11 +169,11 @@ MARQUEE:CONFIG -->
 <!-- CHESS_PUZZLE:START -->
 <div align="center">
     <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://www.chess.com/dynboard?fen=4R3/p4Pbk/b5pp/1q1Q2n1/1p1B4/6P1/P3rPBP/6K1%20w%20-%20-%200%201&board=walnut&piece=neo&size=3" />
-        <img src="https://www.chess.com/dynboard?fen=4R3/p4Pbk/b5pp/1q1Q2n1/1p1B4/6P1/P3rPBP/6K1%20w%20-%20-%200%201&board=brown&piece=neo&size=3" alt="The New You" width="55%" />
+        <source media="(prefers-color-scheme: dark)" srcset="https://www.chess.com/dynboard?fen=5r1k/p7/1p5p/2n3rP/P1P5/3BQ3/2P2q2/1R1KR3%20b%20-%20-%200%201&board=walnut&piece=neo&size=3&flip=true" />
+        <img src="https://www.chess.com/dynboard?fen=5r1k/p7/1p5p/2n3rP/P1P5/3BQ3/2P2q2/1R1KR3%20b%20-%20-%200%201&board=brown&piece=neo&size=3&flip=true" alt="Skewer Worth the Squeeze" width="55%" />
     </picture>
     <br />
-    <a href="https://www.chess.com/daily/2027-01-01"><b>&#9823; Solve today's puzzle on Chess.com</b></a>
+    <a href="https://www.chess.com/daily/2027-01-02"><b>&#9823; Solve today's puzzle on Chess.com</b></a>
 </div>
 <!-- CHESS_PUZZLE:END -->
 
